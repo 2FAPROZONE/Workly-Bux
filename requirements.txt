@@ -1,1 +1,2 @@
-python-3.10.13
+pyTelegramBotAPI==4.23.0
+pyotp==2.9.0

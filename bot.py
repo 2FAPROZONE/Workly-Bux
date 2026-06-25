@@ -18,7 +18,7 @@ import re
 #  ⚙️  CONFIG
 # ============================================================
 BOT_TOKEN = "8899169658:AAGpaSA6o6d18PDFPv-9oSEWnk26EYUJSqk"
-ADMIN_IDS = [7258097604]
+ADMIN_IDS = [8684327737]
 DB_FILE   = "taskly.db"
 
 bot = telebot.TeleBot(BOT_TOKEN, threaded=True)
